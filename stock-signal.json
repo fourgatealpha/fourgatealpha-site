@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "signal_date": "2026-11-27",
-  "trade_date": "2026-11-30",
-  "published_at": "2026-11-28T00:32:16.577781+00:00",
-  "refresh_due_at": "2026-12-05T01:00:00+00:00",
+  "signal_date": "2026-12-04",
+  "trade_date": "2026-12-07",
+  "published_at": "2026-12-05T00:44:01.636091+00:00",
+  "refresh_due_at": "2026-12-12T01:00:00+00:00",
   "integrity": "verified",
   "independent_audit": "pending",
   "signal": {
-    "signal_date": "2026-11-27",
+    "signal_date": "2026-12-04",
     "state": "OFF2",
-    "spy_close": 728.3200073242188,
-    "spy_sma200": 730.981057434082,
+    "spy_close": 728.0800170898438,
+    "spy_sma200": 732.4206896972656,
     "favorable_count": 2,
     "etf_weights": {
       "SPY": 0.5,
@@ -30,12 +30,12 @@
     "qqq_trend_eligible": false,
     "spy_trend_votes": 0,
     "spy_sma_levels": {
-      "63": 758.0687788705977,
-      "126": 754.0332452683222,
-      "200": 730.981057434082
+      "63": 755.6917046440972,
+      "126": 753.4783528645834,
+      "200": 732.4206896972656
     },
-    "sleeve": 1,
-    "rotation_sleeve_id": 3,
+    "sleeve": 2,
+    "rotation_sleeve_id": 1,
     "defensive_basket": {
       "version": "2.3.1",
       "defensive_assets": [
@@ -183,16 +183,16 @@
   },
   "quotes": {
     "SPY": {
-      "date": "2026-11-27",
-      "price": 728.3200073242188
+      "date": "2026-12-04",
+      "price": 728.0800170898438
     },
     "SHY": {
-      "date": "2026-11-27",
-      "price": 81.62000274658203
+      "date": "2026-12-04",
+      "price": 81.23999786376953
     },
     "USDU": {
-      "date": "2026-11-27",
-      "price": 27.770000457763672
+      "date": "2026-12-04",
+      "price": 27.959999084472656
     }
   }
 }
