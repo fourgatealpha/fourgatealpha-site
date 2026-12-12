@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "signal_date": "2026-12-04",
-  "trade_date": "2026-12-07",
-  "published_at": "2026-12-05T00:44:01.636091+00:00",
-  "refresh_due_at": "2026-12-12T01:00:00+00:00",
+  "signal_date": "2026-12-11",
+  "trade_date": "2026-12-14",
+  "published_at": "2026-12-12T00:42:08.015122+00:00",
+  "refresh_due_at": "2026-12-19T01:00:00+00:00",
   "integrity": "verified",
   "independent_audit": "pending",
   "signal": {
-    "signal_date": "2026-12-04",
+    "signal_date": "2026-12-11",
     "state": "OFF2",
-    "spy_close": 728.0800170898438,
-    "spy_sma200": 732.4206896972656,
+    "spy_close": 705.2899780273438,
+    "spy_sma200": 733.241139831543,
     "favorable_count": 2,
     "etf_weights": {
       "SPY": 0.5,
       "QQQ": 0.0,
-      "SHY": 0.25,
-      "TLT": 0.0,
+      "SHY": 0.16666666666666666,
+      "TLT": 0.16666666666666666,
       "UUP": 0.0,
       "GLD": 0.0,
       "FXF": 0.0,
       "IBIT": 0.0,
-      "USDU": 0.25,
+      "USDU": 0.16666666666666666,
       "CASH": 0.0
     },
     "strategy_version": "2.3.1",
@@ -30,12 +30,12 @@
     "qqq_trend_eligible": false,
     "spy_trend_votes": 0,
     "spy_sma_levels": {
-      "63": 755.6917046440972,
-      "126": 753.4783528645834,
-      "200": 732.4206896972656
+      "63": 752.1539267888145,
+      "126": 752.814712766617,
+      "200": 733.241139831543
     },
-    "sleeve": 2,
-    "rotation_sleeve_id": 1,
+    "sleeve": 3,
+    "rotation_sleeve_id": 2,
     "defensive_basket": {
       "version": "2.3.1",
       "defensive_assets": [
@@ -97,13 +97,19 @@
         "tier": "ETF",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
+      },
+      {
+        "tier": "ETF",
+        "symbol": "TLT",
+        "kind": "ETF",
+        "weight": 0.16666666666666666
       },
       {
         "tier": "ETF",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Core",
@@ -115,13 +121,19 @@
         "tier": "Core",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
+      },
+      {
+        "tier": "Core",
+        "symbol": "TLT",
+        "kind": "ETF",
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Core",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Balanced",
@@ -133,13 +145,19 @@
         "tier": "Balanced",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "TLT",
+        "kind": "ETF",
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Balanced",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Growth",
@@ -151,13 +169,19 @@
         "tier": "Growth",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
+      },
+      {
+        "tier": "Growth",
+        "symbol": "TLT",
+        "kind": "ETF",
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Growth",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Full Stock",
@@ -169,13 +193,19 @@
         "tier": "Full Stock",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "TLT",
+        "kind": "ETF",
+        "weight": 0.16666666666666666
       },
       {
         "tier": "Full Stock",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.25
+        "weight": 0.16666666666666666
       }
     ],
     "picks": [],
@@ -183,16 +213,20 @@
   },
   "quotes": {
     "SPY": {
-      "date": "2026-12-04",
-      "price": 728.0800170898438
+      "date": "2026-12-11",
+      "price": 705.2899780273438
     },
     "SHY": {
-      "date": "2026-12-04",
-      "price": 81.23999786376953
+      "date": "2026-12-11",
+      "price": 81.43000030517578
+    },
+    "TLT": {
+      "date": "2026-12-11",
+      "price": 81.77999877929688
     },
     "USDU": {
-      "date": "2026-12-04",
-      "price": 27.959999084472656
+      "date": "2026-12-11",
+      "price": 28.1299991607666
     }
   }
 }

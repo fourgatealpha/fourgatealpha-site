@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "signal_date": "2026-12-04",
+  "signal_date": "2026-12-11",
   "start": "1995-02-06",
   "strategy_version": "2.3.1",
   "defensive_basket": {
@@ -44,15 +44,15 @@
     "eligibility": "200 observed ETF sessions; strict majority of SMA63/SMA126/SMA200; equal weights among eligible defensives; preserved single-survivor volatility exception.",
     "leverage": "Defensive capital is carried unchanged in every overlay tier."
   },
-  "market_snapshot_sha256": "c762ddae91b158d9202013f7f2b6fd52d1174bb33ddc725ed68758a2a1c651ec",
+  "market_snapshot_sha256": "3fdb5aacf5def9d4084f04b8ea674e8f986ccbefbbd9b7eb83709de58999efa3",
   "files": {
-    "stock-report.json": "02aff05838fb75c2df8c83325bf691d2ed9cc61c420fc851a14a788dc727c556",
-    "majority-metrics.json": "bed7020e363d01579a9bfdb771d718d72a84b4603513db0d3f3362bbf6242544",
-    "etf-evidence.json": "f9e58237f9b1a28749f8b5bf3a49fcab2884d55c3207efcb482a413e71375f9f",
-    "leverage.json": "92f56fb4f8dcb5f9d57d6c306bdaea5d0ef7c4de8ad97c135985727a87624460",
-    "RESEARCH_stock_signal.json": "364c2005a3efd54ed577ba60f23db8fda830424a155bdae4ca13540617129ca1",
-    "model-cohorts.json": "00ea69bd3cacd9ca7e2537daf535a00bf7c927cc3a48767840973d1752a69935"
+    "stock-report.json": "caacb7c5e5b82ff7cf7f5f7a4258ee3c80ad6ecbfa8a213f68a36f37f6e8cd0c",
+    "majority-metrics.json": "16686f40ef19d598d72d2e3efa925e2e55d11133a15d83805456fcb01f3482bb",
+    "etf-evidence.json": "126c3dcc553ccd631676218ad32fa807996ae50ad9e2567ee1e22ac93451b3cf",
+    "leverage.json": "fa2acfd6eb8e8a32bbf40b78c129e80d655338e1f359f5d09453526adf814157",
+    "RESEARCH_stock_signal.json": "38e4c627e6fb063ebb08b8250d25b38a8188c6beedf60181cf0236ae609f9966",
+    "model-cohorts.json": "0ea9aa3ceb3002011fd4f1038f8cc7145b921a125e4a4b8befb4b7852bfbf84b"
   },
   "leverage_start": "2010-02-16",
-  "stock_allocation_validation_sha256": "4c9ac4df4af193f04502481ef6df2525cf4c140931acd38bae8e1c2d972dfcbe"
+  "stock_allocation_validation_sha256": "b4f60467e49c5ee2c436eb613cca3033dcaa9fb6e7bd502d6166ee72d438ee39"
 }
