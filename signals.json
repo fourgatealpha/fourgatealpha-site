@@ -236,10 +236,10 @@
       "CASH": 0.0
     },
     "strategy_version": "2.3.1",
-    "status": "Holding",
-    "close_date": null,
-    "gain_loss": null,
-    "performance_as_of": "2026-12-11",
+    "status": "Closed",
+    "close_date": "2026-12-14",
+    "gain_loss": -0.0064329797721177084,
+    "performance_as_of": "2026-12-14",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -264,7 +264,7 @@
     "status": "Holding",
     "close_date": null,
     "gain_loss": null,
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-14",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -289,7 +289,7 @@
     "status": "Holding",
     "close_date": null,
     "gain_loss": null,
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-14",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -311,10 +311,10 @@
       "CASH": 0.0
     },
     "strategy_version": "2.3.1",
-    "status": "Scheduled",
+    "status": "Holding",
     "close_date": null,
     "gain_loss": null,
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-14",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   }
 ]
