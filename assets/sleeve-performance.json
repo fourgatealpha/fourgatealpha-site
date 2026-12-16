@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "record_kind": "ACTIVE_MODEL_SLEEVE_PERFORMANCE",
-  "as_of": "2026-12-15",
-  "generated_at": "2026-12-15T22:00:03.971893+00:00",
+  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T22:00:04.762325+00:00",
   "basis": "Unleveraged model total returns from rotation opening prices to the stated closing prices, before trading costs. Initial position weights drift with prices; cash earns the model cash proxy. Benchmarks use the same rotation open and closing date, before trading costs: SPY buy and hold; 80/20 SPY/IEF rebalances at the first market open each month. These are model results, not investor account returns.",
-  "refresh_due_at": "2026-12-17T01:45:00+00:00",
+  "refresh_due_at": "2026-12-18T01:45:00+00:00",
   "source_signal_date": "2026-12-11",
   "etf": [
     {
@@ -25,15 +25,15 @@
         "CASH": 0.0
       },
       "scheduled_close_date": "2026-12-21",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "status": "Holding",
-      "gain_loss": -0.02508092629290276,
+      "gain_loss": -0.018553683971827384,
       "components": [
         {
           "symbol": "SPY",
           "entry_weight": 0.5,
-          "gain_loss": -0.05911210083681784,
-          "contribution": -0.02955605041840892
+          "gain_loss": -0.04875448101686841,
+          "contribution": -0.024377240508434206
         },
         {
           "symbol": "SHY",
@@ -44,24 +44,24 @@
         {
           "symbol": "USDU",
           "entry_weight": 0.25,
-          "gain_loss": 0.015102484155323337,
-          "contribution": 0.0037756210388308342
+          "gain_loss": 0.020496213799725993,
+          "contribution": 0.005124053449931498
         }
       ],
       "note": null,
       "benchmarks": {
         "SPY": {
           "trade_date": "2026-11-30",
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "status": "Holding",
-          "gain_loss": -0.05911210083681784,
+          "gain_loss": -0.04875448101686841,
           "note": null
         },
         "SPY_80_20": {
           "trade_date": "2026-11-30",
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "status": "Holding",
-          "gain_loss": -0.04520476571234955,
+          "gain_loss": -0.03777031379022178,
           "note": null
         }
       }
@@ -84,15 +84,15 @@
         "CASH": 0.0
       },
       "scheduled_close_date": "2026-12-28",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "status": "Holding",
-      "gain_loss": -0.02136594690754101,
+      "gain_loss": -0.014793738113479449,
       "components": [
         {
           "symbol": "SPY",
           "entry_weight": 0.5,
-          "gain_loss": -0.05006481080583147,
-          "contribution": -0.025032405402915736
+          "gain_loss": -0.03960759528417812,
+          "contribution": -0.01980379764208906
         },
         {
           "symbol": "SHY",
@@ -103,24 +103,24 @@
         {
           "symbol": "USDU",
           "entry_weight": 0.25,
-          "gain_loss": 0.011465413707405947,
-          "contribution": 0.0028663534268514868
+          "gain_loss": 0.016839817840345495,
+          "contribution": 0.004209954460086374
         }
       ],
       "note": null,
       "benchmarks": {
         "SPY": {
           "trade_date": "2026-12-07",
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "status": "Holding",
-          "gain_loss": -0.05006481080583147,
+          "gain_loss": -0.03960759528417812,
           "note": null
         },
         "SPY_80_20": {
           "trade_date": "2026-12-07",
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "status": "Holding",
-          "gain_loss": -0.037179454794764144,
+          "gain_loss": -0.029650082008436218,
           "note": null
         }
       }
@@ -143,15 +143,15 @@
         "CASH": 0.0
       },
       "scheduled_close_date": "2027-01-04",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "status": "Holding",
-      "gain_loss": -0.012627069757222255,
+      "gain_loss": -0.007779278997978448,
       "components": [
         {
           "symbol": "SPY",
           "entry_weight": 0.5,
-          "gain_loss": -0.02682493222557103,
-          "contribution": -0.013412466112785515
+          "gain_loss": -0.016111884072623206,
+          "contribution": -0.008055942036311603
         },
         {
           "symbol": "SHY",
@@ -162,30 +162,30 @@
         {
           "symbol": "TLT",
           "entry_weight": 0.165,
-          "gain_loss": 0.0025572220829157555,
-          "contribution": 0.0004219416436810997
+          "gain_loss": -0.00584514540768899,
+          "contribution": -0.0009644489922686834
         },
         {
           "symbol": "USDU",
           "entry_weight": 0.165,
-          "gain_loss": 0.0010637864711089406,
-          "contribution": 0.0001755247677329752
+          "gain_loss": 0.0063829217360766854,
+          "contribution": 0.0010531820864526531
         }
       ],
       "note": null,
       "benchmarks": {
         "SPY": {
           "trade_date": "2026-12-14",
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "status": "Holding",
-          "gain_loss": -0.02682493222557103,
+          "gain_loss": -0.016111884072623206,
           "note": null
         },
         "SPY_80_20": {
           "trade_date": "2026-12-14",
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "status": "Holding",
-          "gain_loss": -0.020861433269602547,
+          "gain_loss": -0.01311801965022985,
           "note": null
         }
       }
@@ -204,15 +204,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-21",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02508092629290276,
+        "gain_loss": -0.018553683971827384,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05911210083681784,
-            "contribution": -0.02955605041840892
+            "gain_loss": -0.04875448101686841,
+            "contribution": -0.024377240508434206
           },
           {
             "symbol": "SHY",
@@ -223,24 +223,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.015102484155323337,
-            "contribution": 0.0037756210388308342
+            "gain_loss": 0.020496213799725993,
+            "contribution": 0.005124053449931498
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05911210083681784,
+            "gain_loss": -0.04875448101686841,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.04520476571234955,
+            "gain_loss": -0.03777031379022178,
             "note": null
           }
         }
@@ -256,15 +256,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-28",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02136594690754101,
+        "gain_loss": -0.014793738113479449,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05006481080583147,
-            "contribution": -0.025032405402915736
+            "gain_loss": -0.03960759528417812,
+            "contribution": -0.01980379764208906
           },
           {
             "symbol": "SHY",
@@ -275,24 +275,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.011465413707405947,
-            "contribution": 0.0028663534268514868
+            "gain_loss": 0.016839817840345495,
+            "contribution": 0.004209954460086374
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05006481080583147,
+            "gain_loss": -0.03960759528417812,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.037179454794764144,
+            "gain_loss": -0.029650082008436218,
             "note": null
           }
         }
@@ -309,15 +309,15 @@
           "USDU": 0.16666666666666666
         },
         "scheduled_close_date": "2027-01-04",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.012624719643831217,
+        "gain_loss": -0.007782067604963472,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.02682493222557103,
-            "contribution": -0.013412466112785515
+            "gain_loss": -0.016111884072623206,
+            "contribution": -0.008055942036311603
           },
           {
             "symbol": "SHY",
@@ -328,30 +328,30 @@
           {
             "symbol": "TLT",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0025572220829157555,
-            "contribution": 0.00042620368048595925
+            "gain_loss": -0.00584514540768899,
+            "contribution": -0.0009741909012814982
           },
           {
             "symbol": "USDU",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0010637864711089406,
-            "contribution": 0.00017729774518482344
+            "gain_loss": 0.0063829217360766854,
+            "contribution": 0.0010638202893461142
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.02682493222557103,
+            "gain_loss": -0.016111884072623206,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.020861433269602547,
+            "gain_loss": -0.01311801965022985,
             "note": null
           }
         }
@@ -369,15 +369,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-21",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02508092629290276,
+        "gain_loss": -0.018553683971827384,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05911210083681784,
-            "contribution": -0.02955605041840892
+            "gain_loss": -0.04875448101686841,
+            "contribution": -0.024377240508434206
           },
           {
             "symbol": "SHY",
@@ -388,24 +388,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.015102484155323337,
-            "contribution": 0.0037756210388308342
+            "gain_loss": 0.020496213799725993,
+            "contribution": 0.005124053449931498
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05911210083681784,
+            "gain_loss": -0.04875448101686841,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.04520476571234955,
+            "gain_loss": -0.03777031379022178,
             "note": null
           }
         }
@@ -421,15 +421,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-28",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02136594690754101,
+        "gain_loss": -0.014793738113479449,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05006481080583147,
-            "contribution": -0.025032405402915736
+            "gain_loss": -0.03960759528417812,
+            "contribution": -0.01980379764208906
           },
           {
             "symbol": "SHY",
@@ -440,24 +440,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.011465413707405947,
-            "contribution": 0.0028663534268514868
+            "gain_loss": 0.016839817840345495,
+            "contribution": 0.004209954460086374
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05006481080583147,
+            "gain_loss": -0.03960759528417812,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.037179454794764144,
+            "gain_loss": -0.029650082008436218,
             "note": null
           }
         }
@@ -474,15 +474,15 @@
           "USDU": 0.16666666666666666
         },
         "scheduled_close_date": "2027-01-04",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.012624719643831217,
+        "gain_loss": -0.007782067604963472,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.02682493222557103,
-            "contribution": -0.013412466112785515
+            "gain_loss": -0.016111884072623206,
+            "contribution": -0.008055942036311603
           },
           {
             "symbol": "SHY",
@@ -493,30 +493,30 @@
           {
             "symbol": "TLT",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0025572220829157555,
-            "contribution": 0.00042620368048595925
+            "gain_loss": -0.00584514540768899,
+            "contribution": -0.0009741909012814982
           },
           {
             "symbol": "USDU",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0010637864711089406,
-            "contribution": 0.00017729774518482344
+            "gain_loss": 0.0063829217360766854,
+            "contribution": 0.0010638202893461142
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.02682493222557103,
+            "gain_loss": -0.016111884072623206,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.020861433269602547,
+            "gain_loss": -0.01311801965022985,
             "note": null
           }
         }
@@ -534,15 +534,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-21",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02508092629290276,
+        "gain_loss": -0.018553683971827384,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05911210083681784,
-            "contribution": -0.02955605041840892
+            "gain_loss": -0.04875448101686841,
+            "contribution": -0.024377240508434206
           },
           {
             "symbol": "SHY",
@@ -553,24 +553,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.015102484155323337,
-            "contribution": 0.0037756210388308342
+            "gain_loss": 0.020496213799725993,
+            "contribution": 0.005124053449931498
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05911210083681784,
+            "gain_loss": -0.04875448101686841,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.04520476571234955,
+            "gain_loss": -0.03777031379022178,
             "note": null
           }
         }
@@ -586,15 +586,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-28",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02136594690754101,
+        "gain_loss": -0.014793738113479449,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05006481080583147,
-            "contribution": -0.025032405402915736
+            "gain_loss": -0.03960759528417812,
+            "contribution": -0.01980379764208906
           },
           {
             "symbol": "SHY",
@@ -605,24 +605,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.011465413707405947,
-            "contribution": 0.0028663534268514868
+            "gain_loss": 0.016839817840345495,
+            "contribution": 0.004209954460086374
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05006481080583147,
+            "gain_loss": -0.03960759528417812,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.037179454794764144,
+            "gain_loss": -0.029650082008436218,
             "note": null
           }
         }
@@ -639,15 +639,15 @@
           "USDU": 0.16666666666666666
         },
         "scheduled_close_date": "2027-01-04",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.012624719643831217,
+        "gain_loss": -0.007782067604963472,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.02682493222557103,
-            "contribution": -0.013412466112785515
+            "gain_loss": -0.016111884072623206,
+            "contribution": -0.008055942036311603
           },
           {
             "symbol": "SHY",
@@ -658,30 +658,30 @@
           {
             "symbol": "TLT",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0025572220829157555,
-            "contribution": 0.00042620368048595925
+            "gain_loss": -0.00584514540768899,
+            "contribution": -0.0009741909012814982
           },
           {
             "symbol": "USDU",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0010637864711089406,
-            "contribution": 0.00017729774518482344
+            "gain_loss": 0.0063829217360766854,
+            "contribution": 0.0010638202893461142
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.02682493222557103,
+            "gain_loss": -0.016111884072623206,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.020861433269602547,
+            "gain_loss": -0.01311801965022985,
             "note": null
           }
         }
@@ -699,15 +699,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-21",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02508092629290276,
+        "gain_loss": -0.018553683971827384,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05911210083681784,
-            "contribution": -0.02955605041840892
+            "gain_loss": -0.04875448101686841,
+            "contribution": -0.024377240508434206
           },
           {
             "symbol": "SHY",
@@ -718,24 +718,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.015102484155323337,
-            "contribution": 0.0037756210388308342
+            "gain_loss": 0.020496213799725993,
+            "contribution": 0.005124053449931498
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05911210083681784,
+            "gain_loss": -0.04875448101686841,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.04520476571234955,
+            "gain_loss": -0.03777031379022178,
             "note": null
           }
         }
@@ -751,15 +751,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-28",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02136594690754101,
+        "gain_loss": -0.014793738113479449,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05006481080583147,
-            "contribution": -0.025032405402915736
+            "gain_loss": -0.03960759528417812,
+            "contribution": -0.01980379764208906
           },
           {
             "symbol": "SHY",
@@ -770,24 +770,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.011465413707405947,
-            "contribution": 0.0028663534268514868
+            "gain_loss": 0.016839817840345495,
+            "contribution": 0.004209954460086374
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05006481080583147,
+            "gain_loss": -0.03960759528417812,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.037179454794764144,
+            "gain_loss": -0.029650082008436218,
             "note": null
           }
         }
@@ -804,15 +804,15 @@
           "USDU": 0.16666666666666666
         },
         "scheduled_close_date": "2027-01-04",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.012624719643831217,
+        "gain_loss": -0.007782067604963472,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.02682493222557103,
-            "contribution": -0.013412466112785515
+            "gain_loss": -0.016111884072623206,
+            "contribution": -0.008055942036311603
           },
           {
             "symbol": "SHY",
@@ -823,30 +823,30 @@
           {
             "symbol": "TLT",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0025572220829157555,
-            "contribution": 0.00042620368048595925
+            "gain_loss": -0.00584514540768899,
+            "contribution": -0.0009741909012814982
           },
           {
             "symbol": "USDU",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0010637864711089406,
-            "contribution": 0.00017729774518482344
+            "gain_loss": 0.0063829217360766854,
+            "contribution": 0.0010638202893461142
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.02682493222557103,
+            "gain_loss": -0.016111884072623206,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.020861433269602547,
+            "gain_loss": -0.01311801965022985,
             "note": null
           }
         }
@@ -864,15 +864,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-21",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02508092629290276,
+        "gain_loss": -0.018553683971827384,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05911210083681784,
-            "contribution": -0.02955605041840892
+            "gain_loss": -0.04875448101686841,
+            "contribution": -0.024377240508434206
           },
           {
             "symbol": "SHY",
@@ -883,24 +883,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.015102484155323337,
-            "contribution": 0.0037756210388308342
+            "gain_loss": 0.020496213799725993,
+            "contribution": 0.005124053449931498
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05911210083681784,
+            "gain_loss": -0.04875448101686841,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-11-30",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.04520476571234955,
+            "gain_loss": -0.03777031379022178,
             "note": null
           }
         }
@@ -916,15 +916,15 @@
           "USDU": 0.25
         },
         "scheduled_close_date": "2026-12-28",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.02136594690754101,
+        "gain_loss": -0.014793738113479449,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.05006481080583147,
-            "contribution": -0.025032405402915736
+            "gain_loss": -0.03960759528417812,
+            "contribution": -0.01980379764208906
           },
           {
             "symbol": "SHY",
@@ -935,24 +935,24 @@
           {
             "symbol": "USDU",
             "entry_weight": 0.25,
-            "gain_loss": 0.011465413707405947,
-            "contribution": 0.0028663534268514868
+            "gain_loss": 0.016839817840345495,
+            "contribution": 0.004209954460086374
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.05006481080583147,
+            "gain_loss": -0.03960759528417812,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-07",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.037179454794764144,
+            "gain_loss": -0.029650082008436218,
             "note": null
           }
         }
@@ -969,15 +969,15 @@
           "USDU": 0.16666666666666666
         },
         "scheduled_close_date": "2027-01-04",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "status": "Holding",
-        "gain_loss": -0.012624719643831217,
+        "gain_loss": -0.007782067604963472,
         "components": [
           {
             "symbol": "SPY",
             "entry_weight": 0.5,
-            "gain_loss": -0.02682493222557103,
-            "contribution": -0.013412466112785515
+            "gain_loss": -0.016111884072623206,
+            "contribution": -0.008055942036311603
           },
           {
             "symbol": "SHY",
@@ -988,30 +988,30 @@
           {
             "symbol": "TLT",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0025572220829157555,
-            "contribution": 0.00042620368048595925
+            "gain_loss": -0.00584514540768899,
+            "contribution": -0.0009741909012814982
           },
           {
             "symbol": "USDU",
             "entry_weight": 0.16666666666666666,
-            "gain_loss": 0.0010637864711089406,
-            "contribution": 0.00017729774518482344
+            "gain_loss": 0.0063829217360766854,
+            "contribution": 0.0010638202893461142
           }
         ],
         "note": null,
         "benchmarks": {
           "SPY": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.02682493222557103,
+            "gain_loss": -0.016111884072623206,
             "note": null
           },
           "SPY_80_20": {
             "trade_date": "2026-12-14",
-            "as_of": "2026-12-15",
+            "as_of": "2026-12-16",
             "status": "Holding",
-            "gain_loss": -0.020861433269602547,
+            "gain_loss": -0.01311801965022985,
             "note": null
           }
         }
