@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "signal_date": "2026-12-11",
-  "trade_date": "2026-12-14",
-  "published_at": "2026-12-12T00:42:08.015122+00:00",
-  "refresh_due_at": "2026-12-19T01:00:00+00:00",
+  "signal_date": "2026-12-18",
+  "trade_date": "2026-12-21",
+  "published_at": "2026-12-19T00:44:39.776140+00:00",
+  "refresh_due_at": "2026-12-26T01:00:00+00:00",
   "integrity": "verified",
   "independent_audit": "pending",
   "signal": {
-    "signal_date": "2026-12-11",
-    "state": "OFF2",
-    "spy_close": 705.2899780273438,
-    "spy_sma200": 733.241139831543,
-    "favorable_count": 2,
+    "signal_date": "2026-12-18",
+    "state": "OFF1",
+    "spy_close": 727.3900146484375,
+    "spy_sma200": 731.5485958862305,
+    "favorable_count": 1,
     "etf_weights": {
-      "SPY": 0.5,
+      "SPY": 0.25,
       "QQQ": 0.0,
-      "SHY": 0.16666666666666666,
-      "TLT": 0.16666666666666666,
+      "SHY": 0.375,
+      "TLT": 0.0,
       "UUP": 0.0,
       "GLD": 0.0,
       "FXF": 0.0,
       "IBIT": 0.0,
-      "USDU": 0.16666666666666666,
+      "USDU": 0.375,
       "CASH": 0.0
     },
     "strategy_version": "2.3.1",
@@ -30,12 +30,12 @@
     "qqq_trend_eligible": false,
     "spy_trend_votes": 0,
     "spy_sma_levels": {
-      "63": 752.1539267888145,
-      "126": 752.814712766617,
-      "200": 733.241139831543
+      "63": 745.3980664450024,
+      "126": 748.8563600570436,
+      "200": 731.5485958862305
     },
-    "sleeve": 3,
-    "rotation_sleeve_id": 2,
+    "sleeve": 1,
+    "rotation_sleeve_id": 3,
     "defensive_basket": {
       "version": "2.3.1",
       "defensive_assets": [
@@ -91,142 +91,598 @@
         "tier": "ETF",
         "symbol": "SPY",
         "kind": "ETF",
-        "weight": 0.5
+        "weight": 0.25
       },
       {
         "tier": "ETF",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.16666666666666666
-      },
-      {
-        "tier": "ETF",
-        "symbol": "TLT",
-        "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
       },
       {
         "tier": "ETF",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
       },
       {
         "tier": "Core",
-        "symbol": "SPY",
-        "kind": "ETF",
-        "weight": 0.5
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.0021061376718225374
+      },
+      {
+        "tier": "Core",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.0035259789187976126
+      },
+      {
+        "tier": "Core",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.0032393870865939514
+      },
+      {
+        "tier": "Core",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.0030412257803916513
+      },
+      {
+        "tier": "Core",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.003284807416607197
+      },
+      {
+        "tier": "Core",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.005848466463180658
+      },
+      {
+        "tier": "Core",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.005956920609902618
+      },
+      {
+        "tier": "Core",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.002932995756183528
+      },
+      {
+        "tier": "Core",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.002396601640931309
+      },
+      {
+        "tier": "Core",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.003544402411243118
+      },
+      {
+        "tier": "Core",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.005427543294703948
+      },
+      {
+        "tier": "Core",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.007388624446672118
+      },
+      {
+        "tier": "Core",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.002973937756146538
+      },
+      {
+        "tier": "Core",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.004992583979642839
+      },
+      {
+        "tier": "Core",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.005840386767180373
       },
       {
         "tier": "Core",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.16666666666666666
-      },
-      {
-        "tier": "Core",
-        "symbol": "TLT",
-        "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
       },
       {
         "tier": "Core",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
+      },
+      {
+        "tier": "Core",
+        "symbol": "SPY",
+        "kind": "ETF",
+        "weight": 0.1875
       },
       {
         "tier": "Balanced",
-        "symbol": "SPY",
-        "kind": "ETF",
-        "weight": 0.5
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.004212275343645075
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.007051957837595225
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.006478774173187903
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.006082451560783303
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.006569614833214394
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.011696932926361316
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.011913841219805236
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.005865991512367056
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.004793203281862618
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.007088804822486236
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.010855086589407896
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.014777248893344235
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.005947875512293076
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.009985167959285678
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.011680773534360747
       },
       {
         "tier": "Balanced",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.16666666666666666
-      },
-      {
-        "tier": "Balanced",
-        "symbol": "TLT",
-        "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
       },
       {
         "tier": "Balanced",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "SPY",
+        "kind": "ETF",
+        "weight": 0.125
       },
       {
         "tier": "Growth",
-        "symbol": "SPY",
-        "kind": "ETF",
-        "weight": 0.5
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.006318413015467612
+      },
+      {
+        "tier": "Growth",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.010577936756392837
+      },
+      {
+        "tier": "Growth",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.009718161259781855
+      },
+      {
+        "tier": "Growth",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.009123677341174953
+      },
+      {
+        "tier": "Growth",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.00985442224982159
+      },
+      {
+        "tier": "Growth",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.017545399389541975
+      },
+      {
+        "tier": "Growth",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.017870761829707853
+      },
+      {
+        "tier": "Growth",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.008798987268550584
+      },
+      {
+        "tier": "Growth",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.0071898049227939265
+      },
+      {
+        "tier": "Growth",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.010633207233729354
+      },
+      {
+        "tier": "Growth",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.016282629884111843
+      },
+      {
+        "tier": "Growth",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.02216587334001635
+      },
+      {
+        "tier": "Growth",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.008921813268439615
+      },
+      {
+        "tier": "Growth",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.014977751938928517
+      },
+      {
+        "tier": "Growth",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.01752116030154112
       },
       {
         "tier": "Growth",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.16666666666666666
-      },
-      {
-        "tier": "Growth",
-        "symbol": "TLT",
-        "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
       },
       {
         "tier": "Growth",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
+      },
+      {
+        "tier": "Growth",
+        "symbol": "SPY",
+        "kind": "ETF",
+        "weight": 0.0625
       },
       {
         "tier": "Full Stock",
-        "symbol": "SPY",
-        "kind": "ETF",
-        "weight": 0.5
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.00842455068729015
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.01410391567519045
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.012957548346375806
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.012164903121566605
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.013139229666428788
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.023393865852722632
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.023827682439610472
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.011731983024734112
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.009586406563725235
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.014177609644972472
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.02171017317881579
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.02955449778668847
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.011895751024586152
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.019970335918571357
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.023361547068721494
       },
       {
         "tier": "Full Stock",
         "symbol": "SHY",
         "kind": "ETF",
-        "weight": 0.16666666666666666
-      },
-      {
-        "tier": "Full Stock",
-        "symbol": "TLT",
-        "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
       },
       {
         "tier": "Full Stock",
         "symbol": "USDU",
         "kind": "ETF",
-        "weight": 0.16666666666666666
+        "weight": 0.375
       }
     ],
-    "picks": [],
+    "picks": [
+      {
+        "symbol": "SNDK",
+        "bucket": "SPY",
+        "rank": 1
+      },
+      {
+        "symbol": "COIN",
+        "bucket": "SPY",
+        "rank": 2
+      },
+      {
+        "symbol": "INTC",
+        "bucket": "SPY",
+        "rank": 3
+      },
+      {
+        "symbol": "LRCX",
+        "bucket": "SPY",
+        "rank": 4
+      },
+      {
+        "symbol": "AMAT",
+        "bucket": "SPY",
+        "rank": 5
+      },
+      {
+        "symbol": "ALB",
+        "bucket": "SPY",
+        "rank": 6
+      },
+      {
+        "symbol": "FICO",
+        "bucket": "SPY",
+        "rank": 7
+      },
+      {
+        "symbol": "TER",
+        "bucket": "SPY",
+        "rank": 8
+      },
+      {
+        "symbol": "NVDA",
+        "bucket": "SPY",
+        "rank": 9
+      },
+      {
+        "symbol": "GLW",
+        "bucket": "SPY",
+        "rank": 10
+      },
+      {
+        "symbol": "CAT",
+        "bucket": "SPY",
+        "rank": 11
+      },
+      {
+        "symbol": "FIS",
+        "bucket": "SPY",
+        "rank": 12
+      },
+      {
+        "symbol": "VRT",
+        "bucket": "SPY",
+        "rank": 13
+      },
+      {
+        "symbol": "FSLR",
+        "bucket": "SPY",
+        "rank": 14
+      },
+      {
+        "symbol": "NOW",
+        "bucket": "SPY",
+        "rank": 15
+      }
+    ],
     "retained_sleeve_actions": []
   },
   "quotes": {
     "SPY": {
-      "date": "2026-12-11",
-      "price": 705.2899780273438
+      "date": "2026-12-18",
+      "price": 727.3900146484375
     },
     "SHY": {
-      "date": "2026-12-11",
-      "price": 81.43000030517578
-    },
-    "TLT": {
-      "date": "2026-12-11",
-      "price": 81.77999877929688
+      "date": "2026-12-18",
+      "price": 81.11000061035156
     },
     "USDU": {
-      "date": "2026-12-11",
-      "price": 28.1299991607666
+      "date": "2026-12-18",
+      "price": 28.1200008392334
+    },
+    "SNDK": {
+      "date": "2026-12-18",
+      "price": 92.31999969482422
+    },
+    "COIN": {
+      "date": "2026-12-18",
+      "price": 93.66999816894531
+    },
+    "INTC": {
+      "date": "2026-12-18",
+      "price": 58.79999923706055
+    },
+    "LRCX": {
+      "date": "2026-12-18",
+      "price": 197.17999267578125
+    },
+    "AMAT": {
+      "date": "2026-12-18",
+      "price": 328.260009765625
+    },
+    "ALB": {
+      "date": "2026-12-18",
+      "price": 81.27999877929688
+    },
+    "FICO": {
+      "date": "2026-12-18",
+      "price": 633.1599731445312
+    },
+    "TER": {
+      "date": "2026-12-18",
+      "price": 245.47999572753906
+    },
+    "NVDA": {
+      "date": "2026-12-18",
+      "price": 141.22000122070312
+    },
+    "GLW": {
+      "date": "2026-12-18",
+      "price": 111.62000274658203
+    },
+    "CAT": {
+      "date": "2026-12-18",
+      "price": 571.1099853515625
+    },
+    "FIS": {
+      "date": "2026-12-18",
+      "price": 24.190000534057617
+    },
+    "VRT": {
+      "date": "2026-12-18",
+      "price": 191.80999755859375
+    },
+    "FSLR": {
+      "date": "2026-12-18",
+      "price": 149.50999450683594
+    },
+    "NOW": {
+      "date": "2026-12-18",
+      "price": 79.48999786376953
     }
   }
 }

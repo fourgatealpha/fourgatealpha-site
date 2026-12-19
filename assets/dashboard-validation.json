@@ -1,1 +1,1 @@
-{"status": "PASS", "end": "2026-12-11", "independent_window_comparisons": 161, "aggregation": "Native baseline ETF close weights reconciled", "public_provider_names": false, "model_data_only": true, "analysis_sha256": "81149f54fddcdaac4efb99b64bdaded4ab067032074711e565c33406e5a6446f"}
+{"status": "PASS", "end": "2026-12-18", "independent_window_comparisons": 161, "aggregation": "Native baseline ETF close weights reconciled", "public_provider_names": false, "model_data_only": true, "analysis_sha256": "6cd16fe5c6c44091dfea13da7fc70c1e881d750b21c000e0ac016f828699cb81"}

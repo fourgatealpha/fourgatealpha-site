@@ -13,8 +13,8 @@
     },
     "status": "Closed",
     "close_date": "2026-09-28",
-    "gain_loss": 0.0075904477666130085,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": 0.0075904368362192465,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -29,8 +29,8 @@
     },
     "status": "Closed",
     "close_date": "2026-10-05",
-    "gain_loss": 0.027091258350158978,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": 0.027091330960741955,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -45,8 +45,8 @@
     },
     "status": "Closed",
     "close_date": "2026-10-12",
-    "gain_loss": 0.019274487624357184,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": 0.019274484196540823,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -61,8 +61,8 @@
     },
     "status": "Closed",
     "close_date": "2026-10-19",
-    "gain_loss": -0.0075972801865371595,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.007597318224807625,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -77,8 +77,8 @@
     },
     "status": "Closed",
     "close_date": "2026-10-26",
-    "gain_loss": -0.021124715217956485,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.021124717913331433,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -93,8 +93,8 @@
     },
     "status": "Closed",
     "close_date": "2026-11-02",
-    "gain_loss": -0.037463481822935726,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.037463480378722866,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -117,8 +117,8 @@
     "strategy_version": "2.3.0",
     "status": "Closed",
     "close_date": "2026-11-09",
-    "gain_loss": -0.03294966164679014,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.03294964010403012,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -141,8 +141,8 @@
     "strategy_version": "2.3.0",
     "status": "Closed",
     "close_date": "2026-11-16",
-    "gain_loss": -0.01651692601570187,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.016516941342505476,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -165,8 +165,8 @@
     "strategy_version": "2.3.0",
     "status": "Closed",
     "close_date": "2026-11-23",
-    "gain_loss": -0.04624398519018469,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.046244025955617274,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -189,8 +189,8 @@
     "strategy_version": "2.3.0",
     "status": "Closed",
     "close_date": "2026-11-30",
-    "gain_loss": -0.030831026674849688,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.03083102834080803,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -213,8 +213,8 @@
     "strategy_version": "2.3.0",
     "status": "Closed",
     "close_date": "2026-12-07",
-    "gain_loss": -0.012346012009283702,
-    "performance_as_of": "2026-12-11",
+    "gain_loss": -0.01234601498049176,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -238,8 +238,8 @@
     "strategy_version": "2.3.1",
     "status": "Closed",
     "close_date": "2026-12-14",
-    "gain_loss": -0.0064329797721177084,
-    "performance_as_of": "2026-12-14",
+    "gain_loss": -0.006432989402934741,
+    "performance_as_of": "2026-12-18",
     "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
@@ -312,6 +312,31 @@
     },
     "strategy_version": "2.3.1",
     "status": "Holding",
+    "close_date": null,
+    "gain_loss": null,
+    "performance_as_of": "2026-12-18",
+    "return_basis": "Published weights; adjusted open-to-open; before trading costs"
+  },
+  {
+    "signal_date": "2026-12-18",
+    "trade_date": "2026-12-21",
+    "sleeve": 1,
+    "system_state": "OFF1",
+    "equity_budget": 0.25,
+    "allocation": {
+      "SPY": 0.25,
+      "QQQ": 0.0,
+      "SHY": 0.375,
+      "TLT": 0.0,
+      "UUP": 0.0,
+      "GLD": 0.0,
+      "FXF": 0.0,
+      "IBIT": 0.0,
+      "USDU": 0.375,
+      "CASH": 0.0
+    },
+    "strategy_version": "2.3.1",
+    "status": "Scheduled",
     "close_date": null,
     "gain_loss": null,
     "performance_as_of": "2026-12-18",

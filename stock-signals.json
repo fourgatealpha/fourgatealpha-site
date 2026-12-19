@@ -535,13 +535,13 @@
     ],
     "status": "Closed",
     "close_date": "2026-11-02",
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-18",
     "gain_loss_by_tier": {
-      "Balanced": -0.053063679055165465,
-      "Core": -0.045282728049437754,
-      "ETF": -0.037501777043710036,
+      "Balanced": -0.05306367833384766,
+      "Core": -0.04528272696746104,
+      "ETF": -0.03750177560107443,
       "FullStock": -0.0686255810666209,
-      "Growth": -0.06084463006089319
+      "Growth": -0.060844629700234285
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -1729,13 +1729,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-09",
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-18",
     "gain_loss_by_tier": {
-      "Balanced": -0.10700962363641318,
-      "Core": -0.06997964264160167,
-      "ETF": -0.03294966164679014,
+      "Balanced": -0.10700961286503317,
+      "Core": -0.06997962648453165,
+      "ETF": -0.03294964010403012,
       "FullStock": -0.18106958562603623,
-      "Growth": -0.1440396046312247
+      "Growth": -0.1440395992455347
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -2763,13 +2763,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-16",
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-18",
     "gain_loss_by_tier": {
-      "Balanced": -0.05173743988776783,
-      "Core": -0.03412718295173485,
-      "ETF": -0.01651692601570187,
+      "Balanced": -0.05173744755116963,
+      "Core": -0.03412719444683755,
+      "ETF": -0.016516941342505476,
       "FullStock": -0.08695795375983378,
-      "Growth": -0.06934769682380083
+      "Growth": -0.06934770065550173
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -3797,13 +3797,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-23",
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-18",
     "gain_loss_by_tier": {
-      "Balanced": -0.04750129199053964,
-      "Core": -0.04687263859036216,
-      "ETF": -0.04624398519018469,
+      "Balanced": -0.04750131237325593,
+      "Core": -0.0468726691644366,
+      "ETF": -0.046244025955617274,
       "FullStock": -0.048758598790894586,
-      "Growth": -0.0481299453907171
+      "Growth": -0.048129955582075244
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -4581,13 +4581,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-30",
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-18",
     "gain_loss_by_tier": {
-      "Balanced": -0.030831026674849688,
-      "Core": -0.030831026674849688,
-      "ETF": -0.030831026674849688,
-      "FullStock": -0.030831026674849688,
-      "Growth": -0.030831026674849688
+      "Balanced": -0.03083102834080803,
+      "Core": -0.03083102834080803,
+      "ETF": -0.03083102834080803,
+      "FullStock": -0.03083102834080803,
+      "Growth": -0.03083102834080803
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -4701,13 +4701,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-12-07",
-    "performance_as_of": "2026-12-11",
+    "performance_as_of": "2026-12-18",
     "gain_loss_by_tier": {
-      "Balanced": -0.012346012009283702,
-      "Core": -0.012346012009283702,
-      "ETF": -0.012346012009283702,
-      "FullStock": -0.012346012009283702,
-      "Growth": -0.012346012009283702
+      "Balanced": -0.01234601498049176,
+      "Core": -0.01234601498049176,
+      "ETF": -0.01234601498049176,
+      "FullStock": -0.01234601498049176,
+      "Growth": -0.01234601498049176
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -4821,13 +4821,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-12-14",
-    "performance_as_of": "2026-12-14",
+    "performance_as_of": "2026-12-18",
     "gain_loss_by_tier": {
-      "Balanced": -0.0064329797721177084,
-      "Core": -0.0064329797721177084,
-      "ETF": -0.0064329797721177084,
-      "FullStock": -0.0064329797721177084,
-      "Growth": -0.0064329797721177084
+      "Balanced": -0.006432989402934741,
+      "Core": -0.006432989402934741,
+      "ETF": -0.006432989402934741,
+      "FullStock": -0.006432989402934741,
+      "Growth": -0.006432989402934741
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -5208,6 +5208,1094 @@
       "ETF": [],
       "FullStock": [],
       "Growth": []
+    }
+  },
+  {
+    "signal_date": "2026-12-18",
+    "trade_date": "2026-12-21",
+    "state": "OFF1",
+    "sleeve": 3,
+    "public_sleeve": 1,
+    "strategy_version": "2.3.1",
+    "picks": [
+      "ALB",
+      "AMAT",
+      "CAT",
+      "COIN",
+      "FICO",
+      "FIS",
+      "FSLR",
+      "GLW",
+      "INTC",
+      "LRCX",
+      "NOW",
+      "NVDA",
+      "SNDK",
+      "TER",
+      "VRT"
+    ],
+    "tiers": [
+      {
+        "tier": "ETF",
+        "symbol": "SPY",
+        "kind": "ETF",
+        "weight": 0.25
+      },
+      {
+        "tier": "ETF",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "ETF",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Core",
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.0021061376718225374
+      },
+      {
+        "tier": "Core",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.0035259789187976126
+      },
+      {
+        "tier": "Core",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.0032393870865939514
+      },
+      {
+        "tier": "Core",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.0030412257803916513
+      },
+      {
+        "tier": "Core",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.003284807416607197
+      },
+      {
+        "tier": "Core",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.005848466463180658
+      },
+      {
+        "tier": "Core",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.005956920609902618
+      },
+      {
+        "tier": "Core",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.002932995756183528
+      },
+      {
+        "tier": "Core",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.002396601640931309
+      },
+      {
+        "tier": "Core",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.003544402411243118
+      },
+      {
+        "tier": "Core",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.005427543294703948
+      },
+      {
+        "tier": "Core",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.007388624446672118
+      },
+      {
+        "tier": "Core",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.002973937756146538
+      },
+      {
+        "tier": "Core",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.004992583979642839
+      },
+      {
+        "tier": "Core",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.005840386767180373
+      },
+      {
+        "tier": "Core",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Core",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Core",
+        "symbol": "SPY",
+        "kind": "ETF",
+        "weight": 0.1875
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.004212275343645075
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.007051957837595225
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.006478774173187903
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.006082451560783303
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.006569614833214394
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.011696932926361316
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.011913841219805236
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.005865991512367056
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.004793203281862618
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.007088804822486236
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.010855086589407896
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.014777248893344235
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.005947875512293076
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.009985167959285678
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.011680773534360747
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "SPY",
+        "kind": "ETF",
+        "weight": 0.125
+      },
+      {
+        "tier": "Growth",
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.006318413015467612
+      },
+      {
+        "tier": "Growth",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.010577936756392837
+      },
+      {
+        "tier": "Growth",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.009718161259781855
+      },
+      {
+        "tier": "Growth",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.009123677341174953
+      },
+      {
+        "tier": "Growth",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.00985442224982159
+      },
+      {
+        "tier": "Growth",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.017545399389541975
+      },
+      {
+        "tier": "Growth",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.017870761829707853
+      },
+      {
+        "tier": "Growth",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.008798987268550584
+      },
+      {
+        "tier": "Growth",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.0071898049227939265
+      },
+      {
+        "tier": "Growth",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.010633207233729354
+      },
+      {
+        "tier": "Growth",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.016282629884111843
+      },
+      {
+        "tier": "Growth",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.02216587334001635
+      },
+      {
+        "tier": "Growth",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.008921813268439615
+      },
+      {
+        "tier": "Growth",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.014977751938928517
+      },
+      {
+        "tier": "Growth",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.01752116030154112
+      },
+      {
+        "tier": "Growth",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Growth",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Growth",
+        "symbol": "SPY",
+        "kind": "ETF",
+        "weight": 0.0625
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "SNDK",
+        "kind": "STOCK",
+        "weight": 0.00842455068729015
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "COIN",
+        "kind": "STOCK",
+        "weight": 0.01410391567519045
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "INTC",
+        "kind": "STOCK",
+        "weight": 0.012957548346375806
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "LRCX",
+        "kind": "STOCK",
+        "weight": 0.012164903121566605
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "AMAT",
+        "kind": "STOCK",
+        "weight": 0.013139229666428788
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "ALB",
+        "kind": "STOCK",
+        "weight": 0.023393865852722632
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "FICO",
+        "kind": "STOCK",
+        "weight": 0.023827682439610472
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "TER",
+        "kind": "STOCK",
+        "weight": 0.011731983024734112
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "NVDA",
+        "kind": "STOCK",
+        "weight": 0.009586406563725235
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "GLW",
+        "kind": "STOCK",
+        "weight": 0.014177609644972472
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "CAT",
+        "kind": "STOCK",
+        "weight": 0.02171017317881579
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "FIS",
+        "kind": "STOCK",
+        "weight": 0.02955449778668847
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "VRT",
+        "kind": "STOCK",
+        "weight": 0.011895751024586152
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "FSLR",
+        "kind": "STOCK",
+        "weight": 0.019970335918571357
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "NOW",
+        "kind": "STOCK",
+        "weight": 0.023361547068721494
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.375
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.375
+      }
+    ],
+    "retained_sleeve_actions": [],
+    "status": "Scheduled",
+    "close_date": null,
+    "performance_as_of": "2026-12-18",
+    "gain_loss_by_tier": {},
+    "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
+    "stock_details_by_tier": {
+      "Balanced": [
+        {
+          "symbol": "SNDK",
+          "weight": 0.004212275343645075,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "COIN",
+          "weight": 0.007051957837595225,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "INTC",
+          "weight": 0.006478774173187903,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "LRCX",
+          "weight": 0.006082451560783303,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "AMAT",
+          "weight": 0.006569614833214394,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "ALB",
+          "weight": 0.011696932926361316,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FICO",
+          "weight": 0.011913841219805236,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "TER",
+          "weight": 0.005865991512367056,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NVDA",
+          "weight": 0.004793203281862618,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "GLW",
+          "weight": 0.007088804822486236,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "CAT",
+          "weight": 0.010855086589407896,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FIS",
+          "weight": 0.014777248893344235,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "VRT",
+          "weight": 0.005947875512293076,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FSLR",
+          "weight": 0.009985167959285678,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NOW",
+          "weight": 0.011680773534360747,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        }
+      ],
+      "Core": [
+        {
+          "symbol": "SNDK",
+          "weight": 0.0021061376718225374,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "COIN",
+          "weight": 0.0035259789187976126,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "INTC",
+          "weight": 0.0032393870865939514,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "LRCX",
+          "weight": 0.0030412257803916513,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "AMAT",
+          "weight": 0.003284807416607197,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "ALB",
+          "weight": 0.005848466463180658,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FICO",
+          "weight": 0.005956920609902618,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "TER",
+          "weight": 0.002932995756183528,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NVDA",
+          "weight": 0.002396601640931309,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "GLW",
+          "weight": 0.003544402411243118,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "CAT",
+          "weight": 0.005427543294703948,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FIS",
+          "weight": 0.007388624446672118,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "VRT",
+          "weight": 0.002973937756146538,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FSLR",
+          "weight": 0.004992583979642839,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NOW",
+          "weight": 0.005840386767180373,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        }
+      ],
+      "ETF": [],
+      "FullStock": [
+        {
+          "symbol": "SNDK",
+          "weight": 0.00842455068729015,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "COIN",
+          "weight": 0.01410391567519045,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "INTC",
+          "weight": 0.012957548346375806,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "LRCX",
+          "weight": 0.012164903121566605,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "AMAT",
+          "weight": 0.013139229666428788,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "ALB",
+          "weight": 0.023393865852722632,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FICO",
+          "weight": 0.023827682439610472,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "TER",
+          "weight": 0.011731983024734112,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NVDA",
+          "weight": 0.009586406563725235,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "GLW",
+          "weight": 0.014177609644972472,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "CAT",
+          "weight": 0.02171017317881579,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FIS",
+          "weight": 0.02955449778668847,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "VRT",
+          "weight": 0.011895751024586152,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FSLR",
+          "weight": 0.019970335918571357,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NOW",
+          "weight": 0.023361547068721494,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        }
+      ],
+      "Growth": [
+        {
+          "symbol": "SNDK",
+          "weight": 0.006318413015467612,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "COIN",
+          "weight": 0.010577936756392837,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "INTC",
+          "weight": 0.009718161259781855,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "LRCX",
+          "weight": 0.009123677341174953,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "AMAT",
+          "weight": 0.00985442224982159,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "ALB",
+          "weight": 0.017545399389541975,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FICO",
+          "weight": 0.017870761829707853,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "TER",
+          "weight": 0.008798987268550584,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NVDA",
+          "weight": 0.0071898049227939265,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "GLW",
+          "weight": 0.010633207233729354,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "CAT",
+          "weight": 0.016282629884111843,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FIS",
+          "weight": 0.02216587334001635,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "VRT",
+          "weight": 0.008921813268439615,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "FSLR",
+          "weight": 0.014977751938928517,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        },
+        {
+          "symbol": "NOW",
+          "weight": 0.01752116030154112,
+          "entry_date": "2026-12-21",
+          "exit_date": null,
+          "gain_loss": null,
+          "status": "Scheduled",
+          "note": null,
+          "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
+        }
+      ]
     }
   }
 ]

@@ -4,39 +4,39 @@
   "results": {
     "period": [
       "1995-02-06",
-      "2026-12-11"
+      "2026-12-18"
     ],
     "etf": {
-      "cagr": 0.1374440652998341,
-      "max_drawdown": -0.14014374197456914,
-      "time_below_10pct": 0.030189620758483034
+      "cagr": 0.13792196911087196,
+      "max_drawdown": -0.14014372802399344,
+      "time_below_10pct": 0.03017080164568009
     },
     "stocks_balanced": {
-      "cagr": 0.17455663833259227,
-      "max_drawdown": -0.19055859571549183,
-      "time_below_10pct": 0.08370758483033933
+      "cagr": 0.1748287872650105,
+      "max_drawdown": -0.19076894271414457,
+      "time_below_10pct": 0.08203465902007231
     },
     "spy": {
-      "cagr": 0.1070598298403147,
-      "max_drawdown": -0.5518911920565712,
-      "time_below_10pct": 0.33221057884231536
+      "cagr": 0.10817770781265956,
+      "max_drawdown": -0.5518911518766518,
+      "time_below_10pct": 0.3323775090387732
     }
   },
   "cards": {
     "home": {
-      "path": "assets/social/home-results-2026-12-11-03d4ac0866bb.png",
-      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 11, 2026. 4D ETF System: annualized return 13.7%, worst drawdown -14.0%, time at least 10% below peak 3.0%. 4D Stock Picker Balanced: annualized return 17.5%, worst drawdown -19.1%, time at least 10% below peak 8.4%. SPY: annualized return 10.7%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
-      "sha256": "5833237647eccf450941d66cfefc6ce297f722bcca9767edc6000a318154e1ae"
+      "path": "assets/social/home-results-2026-12-18-9473053c6e87.png",
+      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 18, 2026. 4D ETF System: annualized return 13.8%, worst drawdown -14.0%, time at least 10% below peak 3.0%. 4D Stock Picker Balanced: annualized return 17.5%, worst drawdown -19.1%, time at least 10% below peak 8.2%. SPY: annualized return 10.8%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
+      "sha256": "20732ab4b47f0b1765cf718383c7a2043d7f225aa988da2aa48b822f8f30fbe4"
     },
     "etf": {
-      "path": "assets/social/etf-results-2026-12-11-03d4ac0866bb.png",
-      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 11, 2026. 4D ETF System: annualized return 13.7%, worst drawdown -14.0%, time at least 10% below peak 3.0%. SPY: annualized return 10.7%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
-      "sha256": "661f8c599e0c1939125ada647d2883a157f6b1740dd0a25ea8848bb34c7c19d9"
+      "path": "assets/social/etf-results-2026-12-18-9473053c6e87.png",
+      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 18, 2026. 4D ETF System: annualized return 13.8%, worst drawdown -14.0%, time at least 10% below peak 3.0%. SPY: annualized return 10.8%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
+      "sha256": "0638f39a5eb3d5647c4a259fa01801ad7cf19354c26b666b46cdb7e2c85cd7fc"
     },
     "stocks": {
-      "path": "assets/social/stocks-results-2026-12-11-03d4ac0866bb.png",
-      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 11, 2026. 4D Stock Picker Balanced: annualized return 17.5%, worst drawdown -19.1%, time at least 10% below peak 8.4%. SPY: annualized return 10.7%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
-      "sha256": "62dfe596895770a54976c505148474cb9c2ec8b228ce86671aeb6c7129807943"
+      "path": "assets/social/stocks-results-2026-12-18-9473053c6e87.png",
+      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 18, 2026. 4D Stock Picker Balanced: annualized return 17.5%, worst drawdown -19.1%, time at least 10% below peak 8.2%. SPY: annualized return 10.8%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
+      "sha256": "b3d4959a79dd9f47f0284628a051e444d35871dbc3e1c133071e6748dea441f3"
     }
   }
 }
