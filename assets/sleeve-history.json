@@ -1363,9 +1363,9 @@
         "trade_date": "2026-11-30",
         "state": "OFF2",
         "strategy_version": "2.3.1",
-        "status": "Holding",
-        "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "status": "Closed",
+        "close_date": "2026-12-21",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -1376,9 +1376,8 @@
         },
         "companies": 0,
         "record_kind": "PUBLISHED_MODEL_SIGNAL",
-        "gain_loss": null,
-        "stocks": [],
-        "scheduled_close_date": "2026-12-21"
+        "gain_loss": 0.005683624625399508,
+        "stocks": []
       },
       {
         "signal_date": "2026-12-04",
@@ -1387,7 +1386,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 2,
@@ -1409,7 +1408,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 3,
@@ -1430,9 +1429,9 @@
         "trade_date": "2026-12-21",
         "state": "OFF1",
         "strategy_version": "2.3.1",
-        "status": "Scheduled",
+        "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -13421,9 +13420,9 @@
         "trade_date": "2026-11-30",
         "state": "OFF2",
         "strategy_version": "2.3.1",
-        "status": "Holding",
-        "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "status": "Closed",
+        "close_date": "2026-12-21",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -13434,9 +13433,8 @@
         },
         "companies": 0,
         "record_kind": "PUBLISHED_MODEL_SIGNAL",
-        "gain_loss": null,
-        "stocks": [],
-        "scheduled_close_date": "2026-12-21"
+        "gain_loss": 0.005683624625399508,
+        "stocks": []
       },
       {
         "signal_date": "2026-12-04",
@@ -13445,7 +13443,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 2,
@@ -13467,7 +13465,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 3,
@@ -13488,9 +13486,9 @@
         "trade_date": "2026-12-21",
         "state": "OFF1",
         "strategy_version": "2.3.1",
-        "status": "Scheduled",
+        "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -13510,7 +13508,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13520,7 +13518,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13530,7 +13528,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13540,7 +13538,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13550,7 +13548,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13560,7 +13558,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13570,7 +13568,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13580,7 +13578,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13590,7 +13588,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13600,7 +13598,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13610,7 +13608,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13620,7 +13618,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13630,7 +13628,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13640,7 +13638,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -13650,7 +13648,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           }
@@ -25631,9 +25629,9 @@
         "trade_date": "2026-11-30",
         "state": "OFF2",
         "strategy_version": "2.3.1",
-        "status": "Holding",
-        "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "status": "Closed",
+        "close_date": "2026-12-21",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -25644,9 +25642,8 @@
         },
         "companies": 0,
         "record_kind": "PUBLISHED_MODEL_SIGNAL",
-        "gain_loss": null,
-        "stocks": [],
-        "scheduled_close_date": "2026-12-21"
+        "gain_loss": 0.005683624625399508,
+        "stocks": []
       },
       {
         "signal_date": "2026-12-04",
@@ -25655,7 +25652,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 2,
@@ -25677,7 +25674,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 3,
@@ -25698,9 +25695,9 @@
         "trade_date": "2026-12-21",
         "state": "OFF1",
         "strategy_version": "2.3.1",
-        "status": "Scheduled",
+        "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -25720,7 +25717,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25730,7 +25727,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25740,7 +25737,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25750,7 +25747,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25760,7 +25757,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25770,7 +25767,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25780,7 +25777,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25790,7 +25787,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25800,7 +25797,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25810,7 +25807,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25820,7 +25817,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25830,7 +25827,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25840,7 +25837,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25850,7 +25847,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -25860,7 +25857,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           }
@@ -37841,9 +37838,9 @@
         "trade_date": "2026-11-30",
         "state": "OFF2",
         "strategy_version": "2.3.1",
-        "status": "Holding",
-        "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "status": "Closed",
+        "close_date": "2026-12-21",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -37854,9 +37851,8 @@
         },
         "companies": 0,
         "record_kind": "PUBLISHED_MODEL_SIGNAL",
-        "gain_loss": null,
-        "stocks": [],
-        "scheduled_close_date": "2026-12-21"
+        "gain_loss": 0.005683624625399508,
+        "stocks": []
       },
       {
         "signal_date": "2026-12-04",
@@ -37865,7 +37861,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 2,
@@ -37887,7 +37883,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 3,
@@ -37908,9 +37904,9 @@
         "trade_date": "2026-12-21",
         "state": "OFF1",
         "strategy_version": "2.3.1",
-        "status": "Scheduled",
+        "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -37930,7 +37926,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -37940,7 +37936,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -37950,7 +37946,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -37960,7 +37956,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -37970,7 +37966,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -37980,7 +37976,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -37990,7 +37986,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38000,7 +37996,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38010,7 +38006,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38020,7 +38016,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38030,7 +38026,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38040,7 +38036,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38050,7 +38046,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38060,7 +38056,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -38070,7 +38066,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           }
@@ -49956,9 +49952,9 @@
         "trade_date": "2026-11-30",
         "state": "OFF2",
         "strategy_version": "2.3.1",
-        "status": "Holding",
-        "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "status": "Closed",
+        "close_date": "2026-12-21",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -49969,9 +49965,8 @@
         },
         "companies": 0,
         "record_kind": "PUBLISHED_MODEL_SIGNAL",
-        "gain_loss": null,
-        "stocks": [],
-        "scheduled_close_date": "2026-12-21"
+        "gain_loss": 0.005683624625399508,
+        "stocks": []
       },
       {
         "signal_date": "2026-12-04",
@@ -49980,7 +49975,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 2,
@@ -50002,7 +49997,7 @@
         "strategy_version": "2.3.1",
         "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 3,
@@ -50023,9 +50018,9 @@
         "trade_date": "2026-12-21",
         "state": "OFF1",
         "strategy_version": "2.3.1",
-        "status": "Scheduled",
+        "status": "Holding",
         "close_date": null,
-        "performance_as_of": "2026-12-18",
+        "performance_as_of": "2026-12-21",
         "performance_note": null,
         "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
         "sleeve": 1,
@@ -50044,7 +50039,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50054,7 +50049,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50064,7 +50059,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50074,7 +50069,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50084,7 +50079,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50094,7 +50089,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50104,7 +50099,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50114,7 +50109,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50124,7 +50119,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50134,7 +50129,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50144,7 +50139,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50154,7 +50149,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50164,7 +50159,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50174,7 +50169,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           },
@@ -50184,7 +50179,7 @@
             "entry_date": "2026-12-21",
             "exit_date": null,
             "gain_loss": null,
-            "status": "Scheduled",
+            "status": "Holding",
             "note": null,
             "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
           }
@@ -51582,15 +51577,14 @@
         "CASH": 0.0
       },
       "strategy_version": "2.3.1",
-      "status": "Holding",
-      "close_date": null,
-      "gain_loss": null,
-      "performance_as_of": "2026-12-18",
+      "status": "Closed",
+      "close_date": "2026-12-21",
+      "gain_loss": 0.005683624625399508,
+      "performance_as_of": "2026-12-21",
       "return_basis": "Published weights; adjusted open-to-open; before trading costs",
       "state": "OFF2",
       "companies": 0,
-      "record_kind": "PUBLISHED_MODEL_SIGNAL",
-      "scheduled_close_date": "2026-12-21"
+      "record_kind": "PUBLISHED_MODEL_SIGNAL"
     },
     {
       "signal_date": "2026-12-04",
@@ -51613,7 +51607,7 @@
       "status": "Holding",
       "close_date": null,
       "gain_loss": null,
-      "performance_as_of": "2026-12-18",
+      "performance_as_of": "2026-12-21",
       "return_basis": "Published weights; adjusted open-to-open; before trading costs",
       "state": "OFF2",
       "companies": 0,
@@ -51641,7 +51635,7 @@
       "status": "Holding",
       "close_date": null,
       "gain_loss": null,
-      "performance_as_of": "2026-12-18",
+      "performance_as_of": "2026-12-21",
       "return_basis": "Published weights; adjusted open-to-open; before trading costs",
       "state": "OFF2",
       "companies": 0,
@@ -51666,10 +51660,10 @@
         "CASH": 0.0
       },
       "strategy_version": "2.3.1",
-      "status": "Scheduled",
+      "status": "Holding",
       "close_date": null,
       "gain_loss": null,
-      "performance_as_of": "2026-12-18",
+      "performance_as_of": "2026-12-21",
       "return_basis": "Published weights; adjusted open-to-open; before trading costs",
       "state": "OFF1",
       "companies": 0,
@@ -51679,6 +51673,6 @@
   ],
   "return_basis": "Frozen backtester sleeve NAV from entry rotation open to the next rotation open. Entry rotation costs and interim membership/terminal accounting included; next rotation costs belong to the next cohort. ETF 5bp/side, stocks 10bp/side, yielding cash.",
   "status_basis": "Measured through the backtest endpoint; open cohorts have no realized gain/loss. These are simulated models, not previously published instructions or investor accounts.",
-  "history_as_of": "2026-12-18",
+  "history_as_of": "2026-12-21",
   "daily_status": "PASS"
 }
