@@ -288,10 +288,9 @@
     "strategy_version": "2.3.1",
     "status": "Closed",
     "close_date": "2026-12-28",
-    "gain_loss": null,
+    "gain_loss": 0.006559157528245985,
     "performance_as_of": "2026-12-28",
-    "return_basis": "Published weights; adjusted open-to-open; before trading costs",
-    "performance_note": "Awaiting verified entry/exit prices"
+    "return_basis": "Published weights; adjusted open-to-open; before trading costs"
   },
   {
     "signal_date": "2026-12-11",

@@ -5063,11 +5063,11 @@
     "close_date": "2026-12-28",
     "performance_as_of": "2026-12-28",
     "gain_loss_by_tier": {
-      "Balanced": null,
-      "Core": null,
-      "ETF": null,
-      "FullStock": null,
-      "Growth": null
+      "Balanced": 0.006559157528245985,
+      "Core": 0.006559157528245985,
+      "ETF": 0.006559157528245985,
+      "FullStock": 0.006559157528245985,
+      "Growth": 0.006559157528245985
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -5076,8 +5076,7 @@
       "ETF": [],
       "FullStock": [],
       "Growth": []
-    },
-    "performance_note": "Awaiting verified entry/exit prices"
+    }
   },
   {
     "signal_date": "2026-12-11",
