@@ -535,13 +535,13 @@
     ],
     "status": "Closed",
     "close_date": "2026-11-02",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
-      "Balanced": -0.05306367241791689,
-      "Core": -0.045282716782962834,
+      "Balanced": -0.05306367138620123,
+      "Core": -0.04528271626710501,
       "ETF": -0.037501761148008794,
-      "FullStock": -0.06862558368782497,
-      "Growth": -0.06084462805287093
+      "FullStock": -0.06862558162439367,
+      "Growth": -0.06084462650529744
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -711,7 +711,7 @@
           "weight": 0.026580270227876252,
           "entry_date": "2026-10-12",
           "exit_date": "2026-11-02",
-          "gain_loss": -0.11149729241739859,
+          "gain_loss": -0.11149725360230578,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -903,7 +903,7 @@
           "weight": 0.013290135113938126,
           "entry_date": "2026-10-12",
           "exit_date": "2026-11-02",
-          "gain_loss": -0.11149729241739859,
+          "gain_loss": -0.11149725360230578,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -1096,7 +1096,7 @@
           "weight": 0.053160540455752504,
           "entry_date": "2026-10-12",
           "exit_date": "2026-11-02",
-          "gain_loss": -0.11149729241739859,
+          "gain_loss": -0.11149725360230578,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -1288,7 +1288,7 @@
           "weight": 0.03987040534181438,
           "entry_date": "2026-10-12",
           "exit_date": "2026-11-02",
-          "gain_loss": -0.11149729241739859,
+          "gain_loss": -0.11149725360230578,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -1729,13 +1729,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-09",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
-      "Balanced": -0.10700961304464576,
-      "Core": -0.06997962657433794,
+      "Balanced": -0.10700961444255284,
+      "Core": -0.06997962727329149,
       "ETF": -0.03294964010403012,
-      "FullStock": -0.1810695859852614,
-      "Growth": -0.14403959951495357
+      "FullStock": -0.18106958878107557,
+      "Growth": -0.1440396016118142
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -1775,7 +1775,7 @@
           "weight": 0.043640213224084304,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": -0.2302732697017763,
+          "gain_loss": -0.23027326949899252,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -1835,7 +1835,7 @@
           "weight": 0.020498302128474418,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": 0.17271409002616522,
+          "gain_loss": 0.17271402139820724,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -1927,7 +1927,7 @@
           "weight": 0.021820106612042152,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": -0.2302732697017763,
+          "gain_loss": -0.23027326949899252,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -1987,7 +1987,7 @@
           "weight": 0.010249151064237209,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": 0.17271409002616522,
+          "gain_loss": 0.17271402139820724,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -2080,7 +2080,7 @@
           "weight": 0.08728042644816861,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": -0.2302732697017763,
+          "gain_loss": -0.23027326949899252,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -2140,7 +2140,7 @@
           "weight": 0.040996604256948836,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": 0.17271409002616522,
+          "gain_loss": 0.17271402139820724,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -2232,7 +2232,7 @@
           "weight": 0.06546031983612646,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": -0.2302732697017763,
+          "gain_loss": -0.23027326949899252,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -2292,7 +2292,7 @@
           "weight": 0.030747453192711625,
           "entry_date": "2026-10-19",
           "exit_date": "2026-11-09",
-          "gain_loss": 0.17271409002616522,
+          "gain_loss": 0.17271402139820724,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -2763,13 +2763,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-16",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
-      "Balanced": -0.051737448770560836,
-      "Core": -0.03412719505653315,
+      "Balanced": -0.05173744983356961,
+      "Core": -0.03412719558803754,
       "ETF": -0.016516941342505476,
-      "FullStock": -0.0869579561986162,
-      "Growth": -0.06934770248458853
+      "FullStock": -0.08695795832463374,
+      "Growth": -0.0693477040791017
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -2859,7 +2859,7 @@
           "weight": 0.0562012527476085,
           "entry_date": "2026-10-26",
           "exit_date": "2026-11-16",
-          "gain_loss": 0.057753126772813745,
+          "gain_loss": 0.05775310785848853,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -3011,7 +3011,7 @@
           "weight": 0.02810062637380425,
           "entry_date": "2026-10-26",
           "exit_date": "2026-11-16",
-          "gain_loss": 0.057753126772813745,
+          "gain_loss": 0.05775310785848853,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -3164,7 +3164,7 @@
           "weight": 0.112402505495217,
           "entry_date": "2026-10-26",
           "exit_date": "2026-11-16",
-          "gain_loss": 0.057753126772813745,
+          "gain_loss": 0.05775310785848853,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -3316,7 +3316,7 @@
           "weight": 0.08430187912141275,
           "entry_date": "2026-10-26",
           "exit_date": "2026-11-16",
-          "gain_loss": 0.057753126772813745,
+          "gain_loss": 0.05775310785848853,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -3797,13 +3797,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-23",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
-      "Balanced": -0.04750131212196763,
-      "Core": -0.04687266903879245,
+      "Balanced": -0.04750131191538662,
+      "Core": -0.046872668935501946,
       "ETF": -0.046244025955617274,
-      "FullStock": -0.04875859828831798,
-      "Growth": -0.04812995520514279
+      "FullStock": -0.04875859787515596,
+      "Growth": -0.048129954895271276
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -3893,7 +3893,7 @@
           "weight": 0.047789386972008394,
           "entry_date": "2026-11-02",
           "exit_date": "2026-11-23",
-          "gain_loss": 0.013796535382750275,
+          "gain_loss": 0.013796539705488442,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -4045,7 +4045,7 @@
           "weight": 0.023894693486004197,
           "entry_date": "2026-11-02",
           "exit_date": "2026-11-23",
-          "gain_loss": 0.013796535382750275,
+          "gain_loss": 0.013796539705488442,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -4198,7 +4198,7 @@
           "weight": 0.09557877394401679,
           "entry_date": "2026-11-02",
           "exit_date": "2026-11-23",
-          "gain_loss": 0.013796535382750275,
+          "gain_loss": 0.013796539705488442,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -4350,7 +4350,7 @@
           "weight": 0.07168408045801258,
           "entry_date": "2026-11-02",
           "exit_date": "2026-11-23",
-          "gain_loss": 0.013796535382750275,
+          "gain_loss": 0.013796539705488442,
           "status": "Closed",
           "note": null,
           "return_basis": "Published tier weights; adjusted open-to-open; before trading costs"
@@ -4581,7 +4581,7 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-11-30",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
       "Balanced": -0.030831026756479946,
       "Core": -0.030831026756479946,
@@ -4701,7 +4701,7 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-12-07",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
       "Balanced": -0.012346018824319793,
       "Core": -0.012346018824319793,
@@ -4821,13 +4821,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-12-14",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
-      "Balanced": -0.006432989402934741,
-      "Core": -0.006432989402934741,
-      "ETF": -0.006432989402934741,
-      "FullStock": -0.006432989402934741,
-      "Growth": -0.006432989402934741
+      "Balanced": -0.006432986025167731,
+      "Core": -0.006432986025167731,
+      "ETF": -0.006432986025167731,
+      "FullStock": -0.006432986025167731,
+      "Growth": -0.006432986025167731
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -4941,13 +4941,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-12-21",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
-      "Balanced": 0.005683624625399508,
-      "Core": 0.005683624625399508,
-      "ETF": 0.005683624625399508,
-      "FullStock": 0.005683624625399508,
-      "Growth": 0.005683624625399508
+      "Balanced": 0.0056836158542359905,
+      "Core": 0.0056836158542359905,
+      "ETF": 0.0056836158542359905,
+      "FullStock": 0.0056836158542359905,
+      "Growth": 0.0056836158542359905
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -5061,13 +5061,13 @@
     "retained_sleeve_actions": [],
     "status": "Closed",
     "close_date": "2026-12-28",
-    "performance_as_of": "2026-12-28",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {
-      "Balanced": 0.006559157528245985,
-      "Core": 0.006559157528245985,
-      "ETF": 0.006559157528245985,
-      "FullStock": 0.006559157528245985,
-      "Growth": 0.006559157528245985
+      "Balanced": 0.013661219043390793,
+      "Core": 0.013661219043390793,
+      "ETF": 0.013661219043390793,
+      "FullStock": 0.013661219043390793,
+      "Growth": 0.013661219043390793
     },
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -5211,7 +5211,7 @@
     "retained_sleeve_actions": [],
     "status": "Holding",
     "close_date": null,
-    "performance_as_of": "2026-12-31",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {},
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -5695,7 +5695,7 @@
     "retained_sleeve_actions": [],
     "status": "Holding",
     "close_date": null,
-    "performance_as_of": "2026-12-31",
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {},
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {
@@ -6383,7 +6383,91 @@
     "retained_sleeve_actions": [],
     "status": "Holding",
     "close_date": null,
-    "performance_as_of": "2026-12-31",
+    "performance_as_of": "2027-01-01",
+    "gain_loss_by_tier": {},
+    "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
+    "stock_details_by_tier": {
+      "Balanced": [],
+      "Core": [],
+      "ETF": [],
+      "FullStock": [],
+      "Growth": []
+    }
+  },
+  {
+    "signal_date": "2026-12-31",
+    "trade_date": "2027-01-04",
+    "state": "OFF0",
+    "sleeve": 2,
+    "public_sleeve": 3,
+    "strategy_version": "2.3.1",
+    "picks": [],
+    "tiers": [
+      {
+        "tier": "ETF",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "ETF",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Core",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Core",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Balanced",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Growth",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Growth",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "SHY",
+        "kind": "ETF",
+        "weight": 0.5
+      },
+      {
+        "tier": "Full Stock",
+        "symbol": "USDU",
+        "kind": "ETF",
+        "weight": 0.5
+      }
+    ],
+    "retained_sleeve_actions": [],
+    "status": "Scheduled",
+    "close_date": null,
+    "performance_as_of": "2027-01-01",
     "gain_loss_by_tier": {},
     "return_basis": "Published tier weights; adjusted open-to-open; before trading costs",
     "stock_details_by_tier": {

@@ -4,39 +4,39 @@
   "results": {
     "period": [
       "1995-02-06",
-      "2026-12-24"
+      "2026-12-31"
     ],
     "etf": {
-      "cagr": 0.13814385143370012,
+      "cagr": 0.13792735457679894,
       "max_drawdown": -0.1401437171848069,
-      "time_below_10pct": 0.03015576323987539
+      "time_below_10pct": 0.030140739818159172
     },
     "stocks_balanced": {
-      "cagr": 0.17512178674893297,
-      "max_drawdown": -0.19075969169592988,
-      "time_below_10pct": 0.08361370716510903
+      "cagr": 0.17329168193036848,
+      "max_drawdown": -0.2014095692252975,
+      "time_below_10pct": 0.08606302154689252
     },
     "spy": {
-      "cagr": 0.10872743652966821,
+      "cagr": 0.10786013821802509,
       "max_drawdown": -0.5518911518766518,
-      "time_below_10pct": 0.33221183800623055
+      "time_below_10pct": 0.33204633204633205
     }
   },
   "cards": {
     "home": {
-      "path": "assets/social/home-results-2026-12-24-a95815d0b38f.png",
-      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 24, 2026. 4D ETF System: annualized return 13.8%, worst drawdown -14.0%, time at least 10% below peak 3.0%. 4D Stock Picker Balanced: annualized return 17.5%, worst drawdown -19.1%, time at least 10% below peak 8.4%. SPY: annualized return 10.9%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
-      "sha256": "85e967198922263cd4e0ef9cff28c75672b1505b341ac011a1fa15c676862284"
+      "path": "assets/social/home-results-2026-12-31-77ba6b810697.png",
+      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 31, 2026. 4D ETF System: annualized return 13.8%, worst drawdown -14.0%, time at least 10% below peak 3.0%. 4D Stock Picker Balanced: annualized return 17.3%, worst drawdown -20.1%, time at least 10% below peak 8.6%. SPY: annualized return 10.8%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
+      "sha256": "8356946deca88eee24b51cb7a607af3ac049adbfdf1605dcaecb0c367bdc9372"
     },
     "etf": {
-      "path": "assets/social/etf-results-2026-12-24-a95815d0b38f.png",
-      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 24, 2026. 4D ETF System: annualized return 13.8%, worst drawdown -14.0%, time at least 10% below peak 3.0%. SPY: annualized return 10.9%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
-      "sha256": "27076c19638c6fd96b45a7f6173daa369479f789d54bb84d3cd3968a9deb41dd"
+      "path": "assets/social/etf-results-2026-12-31-77ba6b810697.png",
+      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 31, 2026. 4D ETF System: annualized return 13.8%, worst drawdown -14.0%, time at least 10% below peak 3.0%. SPY: annualized return 10.8%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
+      "sha256": "8c13d1a28a9fa050441ae3190d7d04b07da1af2bee24ae742738dd86bd8835bd"
     },
     "stocks": {
-      "path": "assets/social/stocks-results-2026-12-24-a95815d0b38f.png",
-      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 24, 2026. 4D Stock Picker Balanced: annualized return 17.5%, worst drawdown -19.1%, time at least 10% below peak 8.4%. SPY: annualized return 10.9%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
-      "sha256": "2fb8b43106da433afe045055628520651cb0dcf91a670e5d12325b5c2c751347"
+      "path": "assets/social/stocks-results-2026-12-31-77ba6b810697.png",
+      "alt": "Four Gate Alpha. Hypothetical backtest, Feb 6, 1995 to Dec 31, 2026. 4D Stock Picker Balanced: annualized return 17.3%, worst drawdown -20.1%, time at least 10% below peak 8.6%. SPY: annualized return 10.8%, worst drawdown -55.2%, time at least 10% below peak 33.2%. Modeled costs included; early ETF history uses proxies. Not live performance.",
+      "sha256": "d26850b879be71d5ebffc367cca9e4ad5d442343cbcb676eb5fcab5f4d0f5549"
     }
   }
 }

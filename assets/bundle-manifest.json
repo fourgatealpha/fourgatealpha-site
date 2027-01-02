@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "signal_date": "2026-12-24",
+  "signal_date": "2026-12-31",
   "start": "1995-02-06",
   "strategy_version": "2.3.1",
   "defensive_basket": {
@@ -44,15 +44,15 @@
     "eligibility": "200 observed ETF sessions; strict majority of SMA63/SMA126/SMA200; equal weights among eligible defensives; preserved single-survivor volatility exception.",
     "leverage": "Defensive capital is carried unchanged in every overlay tier."
   },
-  "market_snapshot_sha256": "a05311d9d456615086ea63702fed6cbc554facaeac15efcafe09f58c9550f930",
+  "market_snapshot_sha256": "f8a9cb68beafe97c60400fa7b4bc0ce92c3a3799b3c464ea71da8023f84d7e15",
   "files": {
-    "stock-report.json": "ae6372951e992beee4ec426b9ac02e502d8949d993ee9d5f2b5f59459483c196",
-    "majority-metrics.json": "00f22eab2a981c35be47dd8b2870463c256e6a740b2abbb400b255833b7b18fe",
-    "etf-evidence.json": "41d10512c6a1ddae0d8bac7560dd1f92e0b5782e5b191310a828563fe1ccf5de",
-    "leverage.json": "2be69b8e2c8e4141eb76e20ca0d61ae7f8d5dd370a8a811ab196f49823fd9a5e",
-    "RESEARCH_stock_signal.json": "622366b8cb58a6f651534305b4a1570afb16ec0731d3dc112b510f9d90867b7d",
-    "model-cohorts.json": "98990259555581cee03d844cfa895c2d3e6bbc1c6b9b42890397245926e6a5a1"
+    "stock-report.json": "d7f90049cd1793a507e6e61dab39e4410b4137f25783e4ffea89063a424d2055",
+    "majority-metrics.json": "8628d385147deeb534b868c0ec7bb73acd5a590ff6e87fbb1fbae72ce0c905d3",
+    "etf-evidence.json": "a9261267214d96f5dc407bbe9b200334fd9f26cfdb54b5f3ab21567aca91f23d",
+    "leverage.json": "a738952236c9dd80b2e21b80ca09f4fa99a8e0fa035d25f67298d7c69861d2ed",
+    "RESEARCH_stock_signal.json": "c0b3b81aad2aded2a15beb45de7a9ff4d203909322a0821f4429e0b648f4cd61",
+    "model-cohorts.json": "c62593ca7b7b2431acbe9b1c5ee498d47dfb4f5e6d9bb220c265da64289e5924"
   },
   "leverage_start": "2010-02-16",
-  "stock_allocation_validation_sha256": "e62b90867a49e18424659f0f4ea20cf9e973afcf8101db5584d921edb434e417"
+  "stock_allocation_validation_sha256": "09558aed4b77e9e0555f450ca5df1587b556480be7ada63f5be16b02fb87b3ad"
 }
